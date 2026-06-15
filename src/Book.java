@@ -5,7 +5,9 @@ public class Book {
     public String getISBN(){
         return isbn;
     }
+
     private boolean isAvailable;
+
     public boolean getAvailability(){
         return isAvailable;
     }

@@ -49,6 +49,15 @@ public class Library {
         }
         return li;
     }
+
+    public void issueBook(String isbn,int memberId){
+
+    }
+
+    public void returnBook(String isbn,int memberId){
+
+    }
+
     public ArrayList<Book> listBooks(){
         return books;
     }

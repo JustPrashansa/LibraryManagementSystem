@@ -14,9 +14,10 @@ public class Main{
         lib.removeBook("24680");
         System.out.println(lib.searchBook("12345"));
         System.out.println(lib.listBooks());
-        System.out.println(lib.totalBooks());
-        System.out.println(lib.getTitle("12345"));
-        System.out.println(lib.availableBooks());
-
+//        System.out.println(lib.totalBooks());
+//        System.out.println(lib.getTitle("12345"));
+//        System.out.println(lib.availableBooks());
+        Member m1=new Member("Prashansa",101);
+        m1.displayMemberInfo();
     }
 }

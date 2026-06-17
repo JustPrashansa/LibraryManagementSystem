@@ -5,11 +5,16 @@ public class Book {
     public String getISBN(){
         return isbn;
     }
-
+    public String getAuthor(){
+        return author;
+    }
     private boolean isAvailable;
 
     public boolean getAvailability(){
         return isAvailable;
+    }
+    public void setAvailability(boolean b){
+        isAvailable=b;
     }
     public String getTitle(){
         return title;

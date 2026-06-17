@@ -1,21 +1,31 @@
+import java.util.*;
+
 public class Member {
     private String name;
-    private int memberId;
-    public Member(String name,int memberId){
+    private String memberId;
+    private ArrayList<Book> borrowedBooks;
+    public Member(String name,String memberId){
         this.name=name;
         this.memberId=memberId;
+        this.borrowedBooks=new ArrayList<>();
+    }
+    @Override
+    public String toString(){
+        return "Member Name : "+name+" | id : "+memberId+" | Borrowed Books : "+borrowedBooks.size();
     }
     public String getName(){
         return name;
     }
-    public int getMemberId(){
+    public String getMemberId(){
         return memberId;
     }
-    public void displayMemberInfo(){
-        System.out.println("Member name : "+name);
-        System.out.println("Member Id : "+ memberId);
+    public ArrayList<Book> getBorrowedBooks(){
+        return borrowedBooks;
     }
-    public void borrowBooks(){
-
+    public void borrowBooks(Book book){
+        borrowedBooks.add(book);
+    }
+    public void returnBooks(Book book){
+        borrowedBooks.remove(book);
     }
 }
